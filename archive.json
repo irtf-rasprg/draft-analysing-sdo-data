@@ -1,7 +1,7 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-26T06:45:30.776509+00:00",
-  "repo": "csperkins/draft-analysing-sdo-data",
+  "timestamp": "2026-11-29T05:30:22.110649+00:00",
+  "repo": "irtf-rasprg/draft-analysing-sdo-data",
   "labels": [
     {
       "name": "bug",
@@ -54,7 +54,7 @@
       "number": 1,
       "id": "I_kwDORciFP88AAAABdVIlxg",
       "title": "draft-irtf-rasprg-analysing-ietf-data-01 comments",
-      "url": "https://github.com/csperkins/draft-analysing-sdo-data/issues/1",
+      "url": "https://github.com/irtf-rasprg/draft-analysing-sdo-data/issues/1",
       "state": "OPEN",
       "author": "gregbo",
       "authorAssociation": "NONE",
